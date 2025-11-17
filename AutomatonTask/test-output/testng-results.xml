@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-17T15:59:48 IST" name="Default suite" finished-at="2025-11-17T16:00:58 IST" duration-ms="69369">
+    <groups>
+    </groups>
+    <test started-at="2025-11-17T15:59:48 IST" name="Default test" finished-at="2025-11-17T16:00:58 IST" duration-ms="69369">
+      <class name="OrangeHRMwithTestNG.OrangeHRM">
+        <test-method is-config="true" signature="setup()[pri:0, instance:OrangeHRMwithTestNG.OrangeHRM@367ffa75]" started-at="2025-11-17T15:59:48 IST" name="setup" finished-at="2025-11-17T15:59:55 IST" duration-ms="6685" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginTest()[pri:1, instance:OrangeHRMwithTestNG.OrangeHRM@367ffa75]" started-at="2025-11-17T15:59:55 IST" name="loginTest" finished-at="2025-11-17T16:00:01 IST" duration-ms="5907" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method signature="addEmployee()[pri:2, instance:OrangeHRMwithTestNG.OrangeHRM@367ffa75]" started-at="2025-11-17T16:00:01 IST" name="addEmployee" finished-at="2025-11-17T16:00:14 IST" duration-ms="12711" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addEmployee -->
+        <test-method signature="searchEmployee()[pri:3, instance:OrangeHRMwithTestNG.OrangeHRM@367ffa75]" started-at="2025-11-17T16:00:14 IST" name="searchEmployee" finished-at="2025-11-17T16:00:18 IST" duration-ms="4202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchEmployee -->
+        <test-method signature="updateEmployee()[pri:4, instance:OrangeHRMwithTestNG.OrangeHRM@367ffa75]" started-at="2025-11-17T16:00:18 IST" name="updateEmployee" finished-at="2025-11-17T16:00:24 IST" duration-ms="6061" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateEmployee -->
+        <test-method signature="leaveModule()[pri:5, instance:OrangeHRMwithTestNG.OrangeHRM@367ffa75]" started-at="2025-11-17T16:00:24 IST" name="leaveModule" finished-at="2025-11-17T16:00:31 IST" duration-ms="7395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- leaveModule -->
+        <test-method signature="timeModule()[pri:6, instance:OrangeHRMwithTestNG.OrangeHRM@367ffa75]" started-at="2025-11-17T16:00:31 IST" name="timeModule" finished-at="2025-11-17T16:00:38 IST" duration-ms="6885" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- timeModule -->
+        <test-method signature="adminUserManagement()[pri:7, instance:OrangeHRMwithTestNG.OrangeHRM@367ffa75]" started-at="2025-11-17T16:00:38 IST" name="adminUserManagement" finished-at="2025-11-17T16:00:47 IST" duration-ms="8774" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adminUserManagement -->
+        <test-method signature="logout()[pri:8, instance:OrangeHRMwithTestNG.OrangeHRM@367ffa75]" started-at="2025-11-17T16:00:47 IST" name="logout" finished-at="2025-11-17T16:00:57 IST" duration-ms="10372" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:OrangeHRMwithTestNG.OrangeHRM@367ffa75]" started-at="2025-11-17T16:00:57 IST" name="tearDown" finished-at="2025-11-17T16:00:58 IST" duration-ms="259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- OrangeHRMwithTestNG.OrangeHRM -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
